@@ -10,4 +10,3 @@ npm-debug.log*
 .vercel
 *.tsbuildinfo
 next-env.d.ts
-GOOGLE_GENERATIVE_AI_API_KEY=AIzaSyC81FqOvNx-U0Y-uD9tKtOY0hS9zW_eR_Q
