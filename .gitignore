@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+build/
+.DS_Store
+*.pem
+npm-debug.log*
+.env*.local
+.env
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+GOOGLE_GENERATIVE_AI_API_KEY=AIzaSyC81FqOvNx-U0Y-uD9tKtOY0hS9zW_eR_Q

@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Warm paper neutrals + deep evergreen accent. One accent color, everything else neutral. */
+    --background: 45 25% 97%;
+    --foreground: 200 15% 12%;
+    --card: 45 30% 99%;
+    --card-foreground: 200 15% 12%;
+    --popover: 45 30% 99%;
+    --popover-foreground: 200 15% 12%;
+    --primary: 168 55% 21%;
+    --primary-foreground: 45 30% 97%;
+    --secondary: 45 15% 92%;
+    --secondary-foreground: 200 15% 18%;
+    --muted: 45 15% 93%;
+    --muted-foreground: 200 8% 42%;
+    --accent: 168 40% 92%;
+    --accent-foreground: 168 55% 16%;
+    --destructive: 6 72% 45%;
+    --destructive-foreground: 45 30% 97%;
+    --success: 152 55% 32%;
+    --warning: 36 90% 42%;
+    --border: 45 12% 86%;
+    --input: 45 12% 84%;
+    --ring: 168 55% 30%;
+    --radius: 0.55rem;
+  }
+
+  .dark {
+    --background: 200 14% 8%;
+    --foreground: 45 15% 90%;
+    --card: 200 12% 11%;
+    --card-foreground: 45 15% 90%;
+    --popover: 200 12% 10%;
+    --popover-foreground: 45 15% 90%;
+    --primary: 165 45% 52%;
+    --primary-foreground: 200 20% 8%;
+    --secondary: 200 10% 16%;
+    --secondary-foreground: 45 15% 85%;
+    --muted: 200 10% 15%;
+    --muted-foreground: 200 8% 60%;
+    --accent: 168 25% 18%;
+    --accent-foreground: 165 40% 75%;
+    --destructive: 4 65% 55%;
+    --destructive-foreground: 200 20% 8%;
+    --success: 152 45% 48%;
+    --warning: 38 85% 55%;
+    --border: 200 10% 18%;
+    --input: 200 10% 20%;
+    --ring: 165 45% 45%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "ss01", "cv11";
+  }
+
+  ::selection {
+    background: hsl(var(--primary) / 0.18);
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--border)) transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: hsl(var(--border));
+    border-radius: 3px;
+  }
+}
+
+/* The resume preview intentionally uses ATS-safe system fonts, not app fonts. */
+.resume-font-serif {
+  font-family: Georgia, "Times New Roman", serif;
+}
+.resume-font-sans {
+  font-family: Arial, Helvetica, "Segoe UI", sans-serif;
+}
